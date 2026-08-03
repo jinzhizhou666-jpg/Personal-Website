@@ -1,2 +1,20 @@
-# Personal-Website
-My personal website built for learning web development.It includes my types of exhitbitions and my prizes I had got,and my experience.
+# Personal Website
+
+This is my personal website project.
+
+## About
+
+I am a computer science student learning web development.
+
+## Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+
+## Progress
+
+- [x] Create GitHub repository
+- [ ] Build homepage
+- [ ] Add projects section
+- [ ] Deploy website
